@@ -3,42 +3,64 @@
   "t": "Elegance",
   "c": "Portrait",
   "d": "",
-  "img": "img-elegance.jpg"
+  "img": "img-elegance.jpg",
+  "price": 0,
+  "st": "nfs"
  },
  {
   "t": "Masculine",
   "c": "Portraits",
   "d": "",
-  "img": "img-masculine.jpg"
+  "img": "img-masculine.jpg",
+  "price": 0,
+  "st": "nfs"
  },
  {
   "t": "Beautifull",
   "c": "Portrait",
   "d": "The kenyan girl with a hint of the western style",
-  "img": "img-beautifull.jpg"
+  "img": "img-beautifull.jpg",
+  "price": 0,
+  "st": "nfs"
  },
  {
   "t": "Goo good gaga",
   "c": "Portrait",
   "d": "African baby are just so beautifull untill they gro wup🤣🤣",
-  "img": "img-goo-good-gaga.jpg"
+  "img": "img-goo-good-gaga.jpg",
+  "price": 0,
+  "st": "nfs"
  },
  {
   "t": "Western",
   "c": "Portrait",
   "d": "The westerns captured in a single potrait",
-  "img": "img-western.jpg"
+  "img": "img-western.jpg",
+  "price": 0,
+  "st": "nfs"
  },
  {
   "t": "Fine girl from nairobi",
   "c": "Portrait",
   "d": "Kenyas beauty in one portrait",
-  "img": "img-fine-girl-from-nairobi.jpg"
+  "img": "img-fine-girl-from-nairobi.jpg",
+  "price": 0,
+  "st": "nfs"
  },
  {
   "t": "La lala",
   "c": "Portrait",
   "d": "I tried",
-  "img": "img-la-lala.jpg"
+  "img": "img-la-lala.jpg",
+  "price": 0,
+  "st": "nfs"
+ },
+ {
+  "t": "My logo",
+  "c": "Portraits",
+  "d": "",
+  "img": "img-my-logo-mx1x0w8g.jpg",
+  "price": 200,
+  "st": "sale"
  }
 ]

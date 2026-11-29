@@ -1,0 +1,27 @@
+{
+ "text": {},
+ "email": "kamauphilip295@gmail.com",
+ "phone": "+254748498386",
+ "ig": "_phill.creates.art",
+ "bio": "PHILL CREATES is the home of Phill's art: an artist, creator and dreamer who draws with patience and detail.",
+ "dep": 0.4,
+ "mname": "",
+ "booked": false,
+ "sizes": [
+  {
+   "n": "A4",
+   "d": "210 × 297 mm",
+   "p": 0
+  },
+  {
+   "n": "A3",
+   "d": "297 × 420 mm",
+   "p": 0
+  },
+  {
+   "n": "A2",
+   "d": "420 × 594 mm",
+   "p": 0
+  }
+ ]
+}
