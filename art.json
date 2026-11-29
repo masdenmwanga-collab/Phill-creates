@@ -8,12 +8,12 @@
   "st": "nfs"
  },
  {
-  "t": "Masculine",
+  "t": "A3 size custom portrait",
   "c": "Portraits",
-  "d": "",
+  "d": "(29.7cm × 42cm) \nTimeless piece of art with every detail brought to attention",
   "img": "img-masculine.jpg",
-  "price": 0,
-  "st": "nfs"
+  "price": 6200,
+  "st": "sold"
  },
  {
   "t": "Beautifull",
@@ -32,15 +32,15 @@
   "st": "nfs"
  },
  {
-  "t": "Western",
+  "t": "A3 size Global art commission",
   "c": "Portrait",
-  "d": "The westerns captured in a single potrait",
+  "d": "A commission work from overseas",
   "img": "img-western.jpg",
-  "price": 0,
-  "st": "nfs"
+  "price": 6200,
+  "st": "sold"
  },
  {
-  "t": "Fine girl from nairobi",
+  "t": "A4 size commissioned portrait",
   "c": "Portrait",
   "d": "Kenyas beauty in one portrait",
   "img": "img-fine-girl-from-nairobi.jpg",
@@ -59,7 +59,7 @@
   "t": "My logo",
   "c": "Portraits",
   "d": "",
-  "img": "img-my-logo-mx1xem7x.jpg",
+  "img": "img-my-logo-mx20sdns.jpg",
   "price": 4000,
   "st": "sale"
  }
