@@ -54,5 +54,13 @@
   "img": "img-la-lala.jpg",
   "price": 0,
   "st": "nfs"
+ },
+ {
+  "t": "My logo",
+  "c": "Portraits",
+  "d": "",
+  "img": "img-my-logo-mx1xem7x.jpg",
+  "price": 4000,
+  "st": "sale"
  }
 ]
