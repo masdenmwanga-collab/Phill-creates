@@ -1,0 +1,40 @@
+{
+ "items": [
+  {
+   "t": "Drawing tutorials",
+   "d": "",
+   "price": 0,
+   "st": "soon",
+   "img": "",
+   "link": "",
+   "ic": "✎"
+  },
+  {
+   "t": "Art workshops",
+   "d": "",
+   "price": 0,
+   "st": "soon",
+   "img": "",
+   "link": "",
+   "ic": "✧"
+  },
+  {
+   "t": "Creative resources",
+   "d": "",
+   "price": 0,
+   "st": "soon",
+   "img": "",
+   "link": "",
+   "ic": "❋"
+  },
+  {
+   "t": "Artist tips & tricks",
+   "d": "",
+   "price": 0,
+   "st": "soon",
+   "img": "",
+   "link": "",
+   "ic": "✺"
+  }
+ ]
+}

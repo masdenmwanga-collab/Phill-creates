@@ -1,0 +1,40 @@
+{
+ "items": [
+  {
+   "t": "Original artwork",
+   "d": "One-of-a-kind pieces, signed by Phill.",
+   "price": 0,
+   "st": "soon",
+   "img": "",
+   "link": "",
+   "ic": "◈"
+  },
+  {
+   "t": "Art prints",
+   "d": "Fine prints of selected works.",
+   "price": 0,
+   "st": "soon",
+   "img": "",
+   "link": "",
+   "ic": "❖"
+  },
+  {
+   "t": "Framed artwork",
+   "d": "Ready to hang.",
+   "price": 0,
+   "st": "soon",
+   "img": "",
+   "link": "",
+   "ic": "▣"
+  },
+  {
+   "t": "Creative products",
+   "d": "Special creative pieces.",
+   "price": 0,
+   "st": "soon",
+   "img": "",
+   "link": "",
+   "ic": "✦"
+  }
+ ]
+}

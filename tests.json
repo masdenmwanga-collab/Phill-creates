@@ -1,6 +1,8 @@
 [
  {
   "n": "Mercy",
-  "q": "The art is beautiful"
+  "q": "The art is beautiful",
+  "r": 0,
+  "v": false
  }
 ]
