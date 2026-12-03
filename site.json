@@ -1,5 +1,9 @@
 {
  "text": {},
+ "layout": {
+  "gl": "slider"
+ },
+ "theme": {},
  "img": {
   "logo": "img-site-logo-mx4i8hk7.png"
  },
