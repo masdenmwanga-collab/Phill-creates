@@ -1,7 +1,39 @@
 {
- "text": {},
+ "text": {
+  "m4": "COMMISSIONED WORKS/GALLERY",
+  "m8": "HOW TO ORDER AN ARTWORK",
+  "m17": "Then send your reference photo in the same chat. Your order is then confirmed",
+  "m5": "ABOUT PHILL-THE ARTIST"
+ },
+ "layout": {
+  "order": [
+   "tests",
+   "gallery",
+   "about",
+   "commissions",
+   "shop",
+   "learn",
+   "news",
+   "contact"
+  ],
+  "hr": "text"
+ },
+ "theme": {
+  "f": {
+   "h": "Bodoni Moda",
+   "b": "Work Sans",
+   "s": "Tangerine"
+  },
+  "t": {
+   "bs": 16,
+   "hw": 800,
+   "hl": 0.06
+  }
+ },
  "img": {
-  "logo": "img-site-logo-mx4i5fh8.png"
+  "logo": "img-site-logo-mx4i5fh8.png",
+  "about": "img-site-about-mxaac8h6.jpg",
+  "art": "img-site-art-mxaadak7.jpg"
  },
  "tt": "",
  "yt": "",
@@ -9,25 +41,25 @@
  "email": "kamauphilip295@gmail.com",
  "phone": "+254748498386",
  "ig": "_phill.creates.art",
- "bio": "PHILL CREATES is the home of Phill's art: an artist, creator and dreamer who draws with patience and detail.",
- "dep": 0.4,
- "mname": "Kamau",
+ "bio": "I am Philip-a pencil artist who expresses imagination in the form of realistic pencil portraits.Every pencil stroke holds a story,a memory,which traces back to beautiful moments.Through pencil I create keepsakes that last forever\n\nMy journey started humbly from just rough sketches and great imagination.With time,I have grown,I am still growing.I believe art is more than pencil on paper,it is beyond that!Here is why I create such great portraits",
+ "dep": 0.5,
+ "mname": "PHILIP WAWERU",
  "booked": false,
  "sizes": [
   {
    "n": "A4",
    "d": "210 × 297 mm",
-   "p": 2000
+   "p": 4000
   },
   {
    "n": "A3",
    "d": "297 × 420 mm",
-   "p": 4000
+   "p": 6200
   },
   {
    "n": "A2",
    "d": "420 × 594 mm",
-   "p": 2000
+   "p": 11000
   }
  ]
 }
