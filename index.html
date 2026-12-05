@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PHILL CREATES — Authentic Art, Timeless Detail</title>
 <meta name="description" content="PHILL CREATES: original portraits and art, commissions and creative learning. Authentic art, timeless detail.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="canonical" href="https://phillcreates.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PHILL CREATES">
+<meta property="og:title" content="PHILL CREATES — Authentic Art, Timeless Detail">
+<meta property="og:description" content="Original portraits and art, commissions and creative learning. Authentic art, timeless detail.">
+<meta property="og:url" content="https://phillcreates.com/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="PHILL CREATES — Authentic Art, Timeless Detail">
+<meta name="twitter:description" content="Original portraits and art, commissions and creative learning.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"PHILL CREATES","url":"https://phillcreates.com/","description":"Original portraits and art, commissions and creative learning."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Phill","jobTitle":"Artist","url":"https://phillcreates.com/","sameAs":["https://www.instagram.com/_phill.creates.art"]}</script>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--ov:.5;--sp:76px;--bkr:8,8,8;--chr:20,19,18;--grr:32,30,26;--aur:198,161,91;--ivr:242,237,227;--dg:#0d0c0b;--oa:#12100c;--fb:Inter,system-ui,sans-serif;--fh:'Cormorant Garamond',Georgia,serif;--fs:'Great Vibes',cursive;--bs:16px;--hw:600;--hls:.12em;--htt:uppercase;--ts:0 1px 12px rgba(0,0,0,.6);--bk:#080808;--ch:#141312;--gr:#201E1A;--au:#C6A15B;--cg:#E0C18A;--iv:#F2EDE3;--mu:#B7B1A8;--ln:#79613A;color-scheme:dark;
@@ -88,6 +101,8 @@ html[data-bt="filled"] .b{background:linear-gradient(135deg,var(--au),var(--cg))
 html[data-bt="soft"] .b{background:rgba(var(--aur),.14);border-color:rgba(var(--aur),.4);color:var(--cg)}
 html[data-ft="left"] footer{text-align:left}html[data-ft="left"] footer nav{justify-content:flex-start}html[data-ft="left"] .so{justify-content:flex-start}html[data-ft="left"] footer .lg{margin:0}
 #dsn .sr{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid #2a2622;padding:6px 0}#dsn .sr button{padding:6px 9px;margin-left:4px;letter-spacing:0}
+.tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}#dsn .tc{border:1px solid #79613A;padding:10px;display:grid;gap:5px;align-content:start}#dsn .tc .sw{display:flex}#dsn .tc .sw i{flex:1;height:22px;display:block;border:1px solid #444}#dsn .tc small{color:#8d877e;font-size:12px}#dsn .tc b{color:#F2EDE3;font-size:15px}
+#tpb{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);transform:translateX(-50%);z-index:56;background:#0d0c0b;border:1px solid #C6A15B;padding:10px 14px;display:flex;gap:10px;align-items:center;color:#E0C18A;font:13px Inter,system-ui,sans-serif;text-shadow:none;max-width:94vw;flex-wrap:wrap;justify-content:center}#tpb button{font:600 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border:1px solid #C6A15B;color:#E0C18A;background:transparent;cursor:pointer}#tpb button:first-of-type{background:#C6A15B;color:#12100c}
 #dsn{position:fixed;left:0;right:0;bottom:0;z-index:50;max-height:46vh;overflow:auto;background:#0d0c0b;border-top:1px solid #C6A15B;padding:10px 14px calc(14px + env(safe-area-inset-bottom,0px));color:#B7B1A8;text-shadow:none;font:14px/1.5 Inter,system-ui,sans-serif}
 #dsn .dt{display:flex;gap:6px;margin-bottom:8px;position:sticky;top:-10px;background:#0d0c0b;padding:4px 0}#dsn button{font:600 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border:1px solid #79613A;color:#E0C18A;background:transparent;cursor:pointer}#dsn button.on{background:#C6A15B;color:#12100c;border-color:#C6A15B}
 #dsn .dm{margin:0 0 8px}#dsn .pl{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}#dsn .pl button{display:flex;align-items:center;gap:8px;letter-spacing:0;text-transform:none;font-size:12px}#dsn .pl span{display:flex}#dsn .pl i{width:14px;height:14px;display:block;border:1px solid #444}
@@ -327,7 +342,8 @@ try{const l=(await gh("/commits?per_page=40")).filter(c=>c.commit.message.indexO
 $("hl").outerHTML=l.length?l.map(c=>`<div class="el"><span>${esc(new Date(c.commit.author.date).toLocaleString())}<small>${esc(c.commit.message.slice(11))}</small></span><button data-e="rest" data-v="${c.sha}">Restore</button></div>`).join(""):'<p style="color:var(--mu)">No saved versions yet. Publish once to create the first.</p>'}catch(e){$("hl").textContent="Could not load history."}}
 const gerr=e=>e.status==401||e.status==403?"GitHub did not accept the admin key. Sign out and enter a new one.":"Something went wrong ("+(e.message||"error")+"). Please try again.";
 document.addEventListener("click",async e=>{const t=e.target.closest("[data-e]");if(!t||!ED&&t.dataset.e!="px")return;const k=t.dataset.e,v=t.dataset.v;
-if(k=="sup"||k=="sdn"){const o=secOrder(),i=o.indexOf(v),j=k=="sup"?i-1:i+1;if(j>=0&&j<o.length){[o[i],o[j]]=[o[j],o[i]];sb(SITE,"layout").order=o;applyLayout();mark();dsnRender()}}
+if(k=="tpv")tplPreview(+v);else if(k=="tpa")tplApply();else if(k=="tpc")tplCancel();
+else if(k=="sup"||k=="sdn"){const o=secOrder(),i=o.indexOf(v),j=k=="sup"?i-1:i+1;if(j>=0&&j<o.length){[o[i],o[j]]=[o[j],o[i]];sb(SITE,"layout").order=o;applyLayout();mark();dsnRender()}}
 else if(k=="shd"){const L=sb(SITE,"layout"),h=(L.hide||[]).slice(),i=h.indexOf(v);if(i<0)h.push(v);else h.splice(i,1);L.hide=h;applyLayout();mark();dsnRender()}
 else if(k=="lrst"){SITE.layout={};applyLayout();mark();dsnRender()}
 else if(k=="dsn")dsnToggle();else if(k=="dx")dsnClose();else if(k=="dt"){DT=v;dsnRender()}
@@ -429,11 +445,12 @@ CKEYS.forEach(k=>set("--"+k,c[k]));
 const light=!!(c.bk&&lum(c.bk)>.5);set("--dg",c.ch);set("--ts",light?"none":undefined);r.colorScheme=light?"light":"dark";
 const fam=n=>n&&ALLF.has(n)?"'"+n+"',"+FB[fcat(n)]:undefined;set("--fh",fam(f.h));set("--fb",fam(f.b));set("--fs",fam(f.s));loadFonts([f.h,f.b,f.s]);
 set("--bs",t.bs?t.bs+"px":undefined);set("--hw",t.hw?String(t.hw):undefined);set("--hls",t.hl!==undefined?t.hl+"em":undefined);set("--htt",t.hu===false?"none":undefined)}
-const TH=()=>(SITE.theme=SITE.theme||{}),sb=(o,k)=>(o[k]=o[k]||{});let DT="c";
+const TH=()=>(SITE.theme=SITE.theme||{}),sb=(o,k)=>(o[k]=o[k]||{});let DT="t";
 function dsnWarn(){const c=Object.assign({},PAL[0].c,(SITE.theme&&SITE.theme.c)||{}),m=[];if(cr(c.iv,c.bk)<4.5)m.push("Text is hard to read on the background.");if(cr(c.mu,c.bk)<3)m.push("Soft text is hard to read on the background.");if(cr(c.oa,c.au)<4.5)m.push("Button text is hard to read on the accent colour.");if(cr(c.cg,c.bk)<3)m.push("The light accent is hard to see on the background.");return m.join(" ")}
 function dsnHTML(tab){const T=SITE.theme||{},c=Object.assign({},PAL[0].c,T.c||{}),f=T.f||{},t=T.t||{};
-const tabs='<div class="dt">'+[["c","Colours"],["f","Fonts"],["l","Layout"]].map(([k,n])=>`<button data-e="dt" data-v="${k}"${tab==k?' class="on"':""}>${n}</button>`).join("")+'<button data-e="dx" aria-label="Close design panel" style="margin-left:auto">Close</button></div>';
+const tabs='<div class="dt">'+[["t","Templates"],["c","Colours"],["f","Fonts"],["l","Layout"]].map(([k,n])=>`<button data-e="dt" data-v="${k}"${tab==k?' class="on"':""}>${n}</button>`).join("")+'<button data-e="dx" aria-label="Close design panel" style="margin-left:auto">Close</button></div>';
 if(tab=="c")return tabs+'<p class="dm">Pick a ready-made colour set, or change any colour below. The page changes as you go. Tap Publish to keep it.</p><div class="pl">'+PAL.map((p,i)=>`<button data-e="pal" data-v="${i}"><span>${[p.c.bk,p.c.au,p.c.iv].map(x=>`<i style="background:${x}"></i>`).join("")}</span>${esc(p.n)}</button>`).join("")+'</div><div class="pk">'+CKEYS.map(k=>`<label>${CNAME[k]}<input type="color" data-ck="${k}" value="${c[k]}"></label>`).join("")+`</div><p class="dw" id="dw" role="status">${esc(dsnWarn())}</p><button data-e="crst">Reset colours</button>`;
+if(tab=="t")return tabs+tplHTML();
 if(tab=="l")return tabs+layoutHTML();
 const opt=(cat,sel)=>FN[cat].map(n=>`<option${n==sel?" selected":""}>${esc(n)}</option>`).join(""),
 sel=(k,l,cur,d)=>`<label>${l}<select data-fk="${k}">${Object.keys(FN).map(cat=>`<optgroup label="${cat}">${opt(cat,cur||d)}</optgroup>`).join("")}</select></label>`;
@@ -461,6 +478,22 @@ const LOPT=[["hd","Header",[["","Logo left, menu right"],["center","Logo centred
 function layoutHTML(){const L=SITE.layout||{},hide=L.hide||[],nm=Object.fromEntries(SEC);
 return '<p class="dm">Move sections up or down, or hide them. Hidden sections can be shown again any time. The top section always stays first.</p><div>'+secOrder().map(id=>`<div class="sr"><span>${nm[id]}${hide.includes(id)?" (hidden)":""}</span><span><button data-e="sup" data-v="${id}" aria-label="Move ${nm[id]} up">\u2191</button><button data-e="sdn" data-v="${id}" aria-label="Move ${nm[id]} down">\u2193</button><button data-e="shd" data-v="${id}">${hide.includes(id)?"Show":"Hide"}</button></span></div>`).join("")+'</div><div class="pk" style="margin-top:10px">'+LOPT.map(([k,l,o])=>`<label>${l}<select data-lk="${k}">${o.map(([v,n])=>`<option value="${v}"${(L[k]||"")==v?" selected":""}>${n}</option>`).join("")}</select></label>`).join("")+'</div><button data-e="lrst">Reset layout</button>'}
 document.addEventListener("change",e=>{if(!ED)return;const el=e.target,k=el.dataset&&el.dataset.lk;if(!k)return;const L=sb(SITE,"layout");if(el.value)L[k]=el.value;else delete L[k];applyLayout();mark()});
+
+/* ===== TEMPLATES: complete looks (colours + fonts + layout). Content is never touched. ===== */
+const TPL=[
+{n:"Luxury Art Gallery",d:"Black, charcoal and gold. The current look.",c:PAL[0].c,f:{h:"Cormorant Garamond",b:"Inter",s:"Great Vibes"},t:{bs:16,hw:600,hl:.12},l:{}},
+{n:"Minimalist Portfolio",d:"Clean, light and spacious, with a centred header and a simple two-column gallery.",c:{bk:"#fbfbfa",ch:"#f2f2f0",gr:"#e8e8e5",au:"#141414",cg:"#333333",iv:"#141414",mu:"#5c5c5c",ln:"#d4d4d0",oa:"#ffffff"},f:{h:"Jost",b:"Jost",s:"Caveat"},t:{bs:17,hw:500,hl:.04,hu:false},l:{hd:"center",hr:"text",gl:"2",sp:"roomy"}},
+{n:"Cinematic Artist",d:"Dramatic and dark. The artwork sits behind the headline and the gallery swipes.",c:PAL[4].c,f:{h:"Bodoni Moda",b:"Work Sans",s:"Tangerine"},t:{bs:16,hw:500,hl:.16},l:{hd:"min",hr:"behind",gl:"slider",bt:"filled",sp:"roomy"}},
+{n:"Modern Creative Studio",d:"Contemporary and bold, with rounded corners and a four-column gallery.",c:PAL[7].c,f:{h:"Syne",b:"Manrope",s:"Caveat"},t:{bs:16,hw:700,hl:.02,hu:false},l:{hr:"left",gl:"4",co:"soft",bt:"filled",sp:"tight",ft:"left"}},
+{n:"Classic Art Gallery",d:"Warm ivory and elegant serif type, like a traditional gallery.",c:PAL[9].c,f:{h:"Playfair Display",b:"Lora",s:"Parisienne"},t:{bs:17,hw:600,hl:.06},l:{hd:"center"}}];
+function tplHTML(){return '<p class="dm">Choose a complete look. You preview it on your real site first. Your artwork, prices, reviews, photos and text never change, and you can adjust anything afterwards in the other tabs.</p><div class="tl">'+TPL.map((x,i)=>`<div class="tc"><div class="sw">${[x.c.bk,x.c.ch,x.c.au,x.c.iv].map(c=>`<i style="background:${c}"></i>`).join("")}</div><b>${esc(x.n)}</b><small>${esc(x.d)}</small><small>${esc(x.f.h)} + ${esc(x.f.b)}</small><button data-e="tpv" data-v="${i}">Preview</button></div>`).join("")+'</div>'}
+let TPV=null;
+function tplSet(i){const T=TPL[i],o=SITE.layout||{},n={};SITE.theme={c:Object.assign({},T.c),f:Object.assign({},T.f),t:Object.assign({},T.t)};
+if(o.order)n.order=o.order;if(o.hide)n.hide=o.hide;Object.keys(T.l).forEach(k=>{if(T.l[k])n[k]=T.l[k]});SITE.layout=n;applyTheme();applyLayout()}
+function tplBar(){const b=$("tpb");if(b&&b.remove)b.remove()}
+function tplPreview(i){if(TPV)tplCancel();TPV={theme:JSON.stringify(SITE.theme),layout:JSON.stringify(SITE.layout)};dsnClose();tplSet(i);const b=document.createElement("div");b.id="tpb";b.innerHTML=`<span>Previewing <b>${esc(TPL[i].n)}</b></span><button data-e="tpa">Apply</button><button data-e="tpc">Cancel</button>`;document.body.appendChild(b)}
+function tplCancel(){if(!TPV)return;SITE.theme=JSON.parse(TPV.theme);SITE.layout=JSON.parse(TPV.layout);TPV=null;applyTheme();applyLayout();tplBar()}
+function tplApply(){if(!TPV)return;TPV=null;tplBar();mark();toast("Template applied. Tap Publish to make it live.")}
 </script>
 </body>
 </html>
