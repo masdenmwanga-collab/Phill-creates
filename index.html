@@ -3,21 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>document.documentElement.setAttribute("data-hold","1");setTimeout(function(){document.documentElement.removeAttribute("data-hold")},2200)</script>
+<style>html[data-hold] body{opacity:0}body{transition:opacity .3s ease}html[data-hold] .wt.bs{animation-play-state:paused}@media(prefers-reduced-motion:reduce){body{transition:none}}</style>
 <title>PHILL CREATES — Authentic Art, Timeless Detail</title>
 <meta name="description" content="PHILL CREATES: original portraits and art, commissions and creative learning. Authentic art, timeless detail.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0b0b0b">
-<link rel="canonical" href="https://phillcreates.com/">
+<link rel="canonical" href="https://phillcreates.art/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PHILL CREATES">
 <meta property="og:title" content="PHILL CREATES — Authentic Art, Timeless Detail">
 <meta property="og:description" content="Original portraits and art, commissions and creative learning. Authentic art, timeless detail.">
-<meta property="og:url" content="https://phillcreates.com/">
+<meta property="og:url" content="https://phillcreates.art/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="PHILL CREATES — Authentic Art, Timeless Detail">
 <meta name="twitter:description" content="Original portraits and art, commissions and creative learning.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"PHILL CREATES","url":"https://phillcreates.com/","description":"Original portraits and art, commissions and creative learning."}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Phill","jobTitle":"Artist","url":"https://phillcreates.com/","sameAs":["https://www.instagram.com/_phill.creates.art"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"PHILL CREATES","url":"https://phillcreates.art/","description":"Original portraits and art, commissions and creative learning."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Phill","jobTitle":"Artist","url":"https://phillcreates.art/","sameAs":["https://www.instagram.com/_phill.creates.art"]}</script>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--ov:.5;--sp:76px;--bkr:8,8,8;--chr:20,19,18;--grr:32,30,26;--aur:198,161,91;--ivr:242,237,227;--dg:#0d0c0b;--oa:#12100c;--fb:Inter,system-ui,sans-serif;--fh:'Cormorant Garamond',Georgia,serif;--fs:'Great Vibes',cursive;--bs:16px;--hw:600;--hls:.12em;--htt:uppercase;--ts:0 1px 12px rgba(0,0,0,.6);--bk:#080808;--ch:#141312;--gr:#201E1A;--au:#C6A15B;--cg:#E0C18A;--iv:#F2EDE3;--mu:#B7B1A8;--ln:#79613A;color-scheme:dark;
@@ -255,13 +257,13 @@ $("cf").onsubmit=e=>{e.preventDefault();const n=$("cn").value.trim(),m=$("ce").v
 $("en").textContent=n?"":"Please enter your name.";$("ee").textContent=em(m)?"":"Enter a valid email.";$("em").textContent=x.length>=10?"":"Message needs at least 10 characters.";
 if(n&&em(m)&&x.length>=10){$("ck").textContent="Thank you "+n+". Your email app will open to send this.";/* INTEGRATION POINT: replace with fetch(FORM_ENDPOINT) */location.href=`mailto:${CFG.email}?subject=${encodeURIComponent("Message from "+n)}&body=${encodeURIComponent(x+"\n\nFrom: "+n+" ("+m+")")}`}};
 if("IntersectionObserver"in window){const io=new IntersectionObserver(r=>r.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll(".rv").forEach(n=>io.observe(n))}else document.querySelectorAll(".rv").forEach(n=>n.classList.add("in"));
-(async()=>{await new Promise(r=>setTimeout(r,0));await ARTP;const gj=async f=>{let r;try{r=await fetch(f,{cache:"no-store"})}catch(e){return null}if(!r.ok)return r.status==404?[]:null;try{return await r.json()}catch(e){return[]}};
-const b=await gj("base.json");if(b&&!Array.isArray(b)&&typeof b.t=="string"){Object.assign(ART[0],{t:b.t,c:b.c||"Portraits",d:b.d||"",price:+b.price||0,st:["sale","nfs","sold"].includes(b.st)?b.st:"nfs"});grid()}
-const t=await gj("tests.json");if(Array.isArray(t)){TESTS=t.filter(x=>x&&typeof x.n=="string"&&typeof x.q=="string").slice(0,50).map(tm);rt()}
-const c=await gj("codes.json");if(Array.isArray(c)){HASHES=c.filter(x=>/^[0-9a-f]{64}$/.test(x));hOK=true}
-const sh=await gj("shop.json");if(sh&&Array.isArray(sh.items))SHOP=sh.items.filter(x=>x&&typeof x.t=="string").map(ci);
-const ln=await gj("learn.json");if(ln&&Array.isArray(ln.items))LEARN=ln.items.filter(x=>x&&typeof x.t=="string").map(ci);rc();
-const s=await gj("site.json");if(s&&!Array.isArray(s))applySite(s);boot()})();
+(async()=>{const gj=async f=>{let r;try{r=await fetch(f,{cache:"no-store"})}catch(e){return null}if(!r.ok)return r.status==404?[]:null;try{return await r.json()}catch(e){return[]}};const P=["base","tests","codes","shop","learn","site"].map(n=>gj(n+".json"));await new Promise(r=>setTimeout(r,0));await ARTP;
+const b=await P[0];if(b&&!Array.isArray(b)&&typeof b.t=="string"){Object.assign(ART[0],{t:b.t,c:b.c||"Portraits",d:b.d||"",price:+b.price||0,st:["sale","nfs","sold"].includes(b.st)?b.st:"nfs"});grid()}
+const t=await P[1];if(Array.isArray(t)){TESTS=t.filter(x=>x&&typeof x.n=="string"&&typeof x.q=="string").slice(0,50).map(tm);rt()}
+const c=await P[2];if(Array.isArray(c)){HASHES=c.filter(x=>/^[0-9a-f]{64}$/.test(x));hOK=true}
+const sh=await P[3];if(sh&&Array.isArray(sh.items))SHOP=sh.items.filter(x=>x&&typeof x.t=="string").map(ci);
+const ln=await P[4];if(ln&&Array.isArray(ln.items))LEARN=ln.items.filter(x=>x&&typeof x.t=="string").map(ci);rc();
+const s=await P[5];if(s&&!Array.isArray(s))applySite(s);boot();document.documentElement.removeAttribute("data-hold")})();
 
 ARTP=(async()=>{try{const r=await fetch("art.json",{cache:"no-store"});if(r.ok){const d=await r.json();if(Array.isArray(d)){ART=[ART[0]].concat(d.filter(x=>x&&typeof x.t=="string"&&/^(\/_blob\/|https:\/\/|img-)[\w\/.\-%:?=&]+$/.test(x.img||"")).map(x=>({t:x.t,c:x.c||"Portraits",d:x.d||"",img:x.img,price:+x.price||0,st:["sale","nfs","sold"].includes(x.st)?x.st:"nfs"})));grid()}}}catch(e){}
 try{if(window.claude){const a=await claude.use("assets");if(a){$("cb").style.display=$("ab").style.display=$("tb").style.display="inline-block"}}}catch(e){}})();
